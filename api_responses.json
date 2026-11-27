@@ -1,0 +1,35 @@
+
+{
+  "get_home": {
+    "status_code": 200,
+    "response": {
+      "message": "API is running"
+    }
+  },
+  "predict_success": {
+    "status_code": 200,
+    "response": {
+      "prediction": "Electric household essentials"
+    }
+  },
+  "missing_feature_test": {
+    "status_code": 422,
+    "response": {
+      "detail": {
+        "message": "Input features do not match the model requirements",
+        "missing_features": ["Quantity"],
+        "unexpected_features": []
+      }
+    }
+  },
+  "unexpected_feature_test": {
+    "status_code": 422,
+    "response": {
+      "detail": {
+        "message": "Input features do not match the model requirements",
+        "missing_features": [],
+        "unexpected_features": ["Extra Column"]
+      }
+    }
+  }
+}
